@@ -1,0 +1,8 @@
+*.class
+client_input.txt
+client_output.txt
+client_error.txt
+server_input.txt
+server_output.txt
+server_error.txt
+.qodo/
